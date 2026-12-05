@@ -1,0 +1,16 @@
+# Trained deep learning models (too large for GitHub)
+models/
+# Python cache files
+__pycache__/
+*.pyc
+# Virtual environments
+venv/
+.venv/
+# Environment variables and secrets
+.env
+# System files
+.DS_Store
+Thumbs.db
+
+# Large model file accidentally stored in images
+images/ResNet101.h5

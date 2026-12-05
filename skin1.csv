@@ -1,0 +1,5 @@
+Model,Accuracy
+ResNet101,76.06
+DCNN,86.36
+VGG-16,78.79
+AlexNet,52.73
